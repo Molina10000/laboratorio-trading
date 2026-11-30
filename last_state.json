@@ -3,7 +3,9 @@
     "EUR/USD": {
       "activo": "EUR/USD",
       "advertencias": [
+        "La senal local y el sesgo multi-temporal no coinciden; evitar operar contra el contexto permitido.",
         "No hay patrón confirmado en la última vela analizada.",
+        "La tendencia actual va en contra del sesgo operativo.",
         "Sin patrón confirmado, no se habilita una posible operación."
       ],
       "alineacion": "Confirmada",
@@ -11,20 +13,19 @@
       "contexto_4h": "BAJISTA",
       "entrada": "NO HABILITADA",
       "motivos": [
-        "La tendencia bajista está alineada con el sesgo de venta.",
-        "El precio está por debajo de EMA 50/200 o reaccionando bajo ellas.",
-        "Posible ruptura bajista de rango, pero falta cierre de confirmación.",
-        "Hay tendencia clara, pero todavía no hay patrón confirmado."
+        "4H bajista + 1H bajista con tendencia lateral = no hay alineacion completa; esperar confirmacion.",
+        "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
+        "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
       ],
-      "precio": 1.0938525199890137,
-      "precio_texto": "1.09385",
+      "precio": 1.093135118484497,
+      "precio_texto": "1.09314",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "VENTA",
       "symbol": "EURUSD=X",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-11-27T22:00:00"
+      "timestamp": "2026-12-04T00:00:00"
     },
     "Oro": {
       "activo": "Oro",
@@ -42,15 +43,15 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 3674.60009765625,
-      "precio_texto": "3674.60",
+      "precio": 3708.300048828125,
+      "precio_texto": "3708.30",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
       "symbol": "GC=F",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-11-27T17:30:00"
+      "timestamp": "2026-12-04T00:00:00"
     },
     "Petróleo WTI": {
       "activo": "Petróleo WTI",
@@ -69,16 +70,16 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 82.81999969482422,
-      "precio_texto": "82.82",
-      "score": 55,
+      "precio": 83.36000061035156,
+      "precio_texto": "83.36",
+      "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
       "symbol": "CL=F",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-11-27T17:30:00"
+      "timestamp": "2026-12-04T00:00:00"
     }
   },
-  "checked_at": "2026-11-29T18:12:23.064364+00:00"
+  "checked_at": "2026-11-30T00:26:47.847394+00:00"
 }
