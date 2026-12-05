@@ -33,7 +33,6 @@
       "advertencias": [
         "El contexto multi-temporal no autoriza una compra ni una venta en este momento.",
         "No hay patrón confirmado en la última vela analizada.",
-        "La lectura 1H aun no esta suficientemente alineada con 4H para habilitar entrada.",
         "Sin patrón confirmado, no se habilita una posible operación."
       ],
       "alineacion": "No confirmada",
@@ -45,8 +44,8 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 3820.10009765625,
-      "precio_texto": "3820.10",
+      "precio": 3783.300048828125,
+      "precio_texto": "3783.30",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
@@ -72,8 +71,8 @@
         "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
         "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
       ],
-      "precio": 83.06999969482422,
-      "precio_texto": "83.07",
+      "precio": 83.1500015258789,
+      "precio_texto": "83.15",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "VENTA",
@@ -83,5 +82,5 @@
       "timestamp": "2026-12-04T21:00:00"
     }
   },
-  "checked_at": "2026-12-05T04:28:28.411155+00:00"
+  "checked_at": "2026-12-05T13:41:10.563286+00:00"
 }
