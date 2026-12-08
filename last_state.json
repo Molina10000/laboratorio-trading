@@ -3,9 +3,7 @@
     "EUR/USD": {
       "activo": "EUR/USD",
       "advertencias": [
-        "El contexto multi-temporal no autoriza una compra ni una venta en este momento.",
-        "No hay patrón confirmado en la última vela analizada.",
-        "Sin patrón confirmado, no se habilita una posible operación."
+        "El contexto multi-temporal no autoriza una compra ni una venta en este momento."
       ],
       "alineacion": "No confirmada",
       "contexto_1h": "MIXTO",
@@ -14,11 +12,11 @@
       "motivos": [
         "4H bajista + 1H mixto/lateral = no hay alineacion completa; esperar confirmacion.",
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
-        "1H todavia no confirma un patron operativo valido."
+        "Aunque exista una lectura local en 1H, no es operable mientras la multi-temporalidad siga en esperar."
       ],
-      "precio": 1.0871928930282593,
-      "precio_texto": "1.08719",
-      "score": 45,
+      "precio": 1.086130142211914,
+      "precio_texto": "1.08613",
+      "score": 69,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
       "symbol": "EURUSD=X",
@@ -43,9 +41,9 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 3812.0,
-      "precio_texto": "3812.00",
-      "score": 40,
+      "precio": 3803.5,
+      "precio_texto": "3803.50",
+      "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
       "symbol": "GC=F",
@@ -58,7 +56,7 @@
       "advertencias": [
         "La senal local y el sesgo multi-temporal no coinciden; evitar operar contra el contexto permitido.",
         "No hay patrón confirmado en la última vela analizada.",
-        "La tendencia actual va en contra del sesgo operativo.",
+        "RSI en zona neutral entre 40 y 60, sin impulso claro.",
         "Sin patrón confirmado, no se habilita una posible operación."
       ],
       "alineacion": "Confirmada",
@@ -70,8 +68,8 @@
         "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
         "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
       ],
-      "precio": 81.19999694824219,
-      "precio_texto": "81.20",
+      "precio": 82.08999633789062,
+      "precio_texto": "82.09",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "VENTA",
@@ -81,5 +79,5 @@
       "timestamp": "2026-12-11T00:00:00"
     }
   },
-  "checked_at": "2026-12-07T23:45:31.753614+00:00"
+  "checked_at": "2026-12-08T08:39:18.039061+00:00"
 }
