@@ -5,6 +5,7 @@
       "advertencias": [
         "La senal local y el sesgo multi-temporal no coinciden; evitar operar contra el contexto permitido.",
         "No hay patrón confirmado en la última vela analizada.",
+        "RSI en zona neutral entre 40 y 60, sin impulso claro.",
         "Sin patrón confirmado, no se habilita una posible operación."
       ],
       "alineacion": "Confirmada",
@@ -16,15 +17,15 @@
         "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
         "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
       ],
-      "precio": 1.077702283859253,
-      "precio_texto": "1.07770",
+      "precio": 1.079097867012024,
+      "precio_texto": "1.07910",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "VENTA",
       "symbol": "EURUSD=X",
       "temporalidad": "1H",
       "tendencia": "Bajista",
-      "timestamp": "2026-12-11T17:00:00"
+      "timestamp": "2026-12-11T22:00:00"
     },
     "Oro": {
       "activo": "Oro",
@@ -44,15 +45,15 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 3737.0,
-      "precio_texto": "3737.00",
+      "precio": 3743.699951171875,
+      "precio_texto": "3743.70",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
       "symbol": "GC=F",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-12-11T17:00:00"
+      "timestamp": "2026-12-11T21:00:00"
     },
     "Petróleo WTI": {
       "activo": "Petróleo WTI",
@@ -71,16 +72,16 @@
         "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
         "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
       ],
-      "precio": 77.0999984741211,
-      "precio_texto": "77.10",
+      "precio": 76.94999694824219,
+      "precio_texto": "76.95",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "VENTA",
       "symbol": "CL=F",
       "temporalidad": "1H",
       "tendencia": "Bajista",
-      "timestamp": "2026-12-11T17:00:00"
+      "timestamp": "2026-12-11T21:00:00"
     }
   },
-  "checked_at": "2026-12-11T17:58:44.089782+00:00"
+  "checked_at": "2026-12-12T09:23:20.396068+00:00"
 }
