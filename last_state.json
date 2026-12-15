@@ -3,57 +3,29 @@
     "EUR/USD": {
       "activo": "EUR/USD",
       "advertencias": [
-        "No hay patrón confirmado en la última vela analizada.",
-        "Sin patrón confirmado, no se habilita una posible operación."
+        "El contexto multi-temporal no autoriza una compra ni una venta en este momento."
       ],
-      "alineacion": "Confirmada",
-      "contexto_1h": "BAJISTA",
+      "alineacion": "No confirmada",
+      "contexto_1h": "ALCISTA",
       "contexto_4h": "BAJISTA",
       "entrada": "NO HABILITADA",
       "motivos": [
-        "La tendencia bajista está alineada con el sesgo de venta.",
-        "El precio está por debajo de EMA 50/200 o reaccionando bajo ellas.",
-        "Posible ruptura bajista de rango, pero falta cierre de confirmación.",
-        "Hay tendencia clara, pero todavía no hay patrón confirmado."
+        "4H bajista + 1H alcista con tendencia lateral = no hay alineacion completa; esperar confirmacion.",
+        "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
+        "Aunque exista una lectura local en 1H, no es operable mientras la multi-temporalidad siga en esperar."
       ],
-      "precio": 1.0744600296020508,
-      "precio_texto": "1.07446",
-      "score": 45,
+      "precio": 1.0761945247650146,
+      "precio_texto": "1.07619",
+      "score": 65,
       "semaforo": "VIGILAR",
-      "sesgo": "VENTA",
+      "sesgo": "ESPERAR",
       "symbol": "EURUSD=X",
       "temporalidad": "1H",
-      "tendencia": "Bajista",
+      "tendencia": "Lateral",
       "timestamp": "2026-12-18T00:00:00"
     },
     "Oro": {
       "activo": "Oro",
-      "advertencias": [
-        "La senal local y el sesgo multi-temporal no coinciden; evitar operar contra el contexto permitido.",
-        "No hay patrón confirmado en la última vela analizada.",
-        "Sin patrón confirmado, no se habilita una posible operación."
-      ],
-      "alineacion": "Confirmada",
-      "contexto_1h": "BAJISTA",
-      "contexto_4h": "BAJISTA",
-      "entrada": "NO HABILITADA",
-      "motivos": [
-        "4H bajista + 1H bajista = alineacion confirmada.",
-        "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
-        "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
-      ],
-      "precio": 3682.39990234375,
-      "precio_texto": "3682.40",
-      "score": 45,
-      "semaforo": "VIGILAR",
-      "sesgo": "VENTA",
-      "symbol": "GC=F",
-      "temporalidad": "1H",
-      "tendencia": "Bajista",
-      "timestamp": "2026-12-18T00:00:00"
-    },
-    "Petróleo WTI": {
-      "activo": "Petróleo WTI",
       "advertencias": [
         "No hay patrón confirmado en la última vela analizada.",
         "RSI en zona neutral entre 40 y 60, sin impulso claro.",
@@ -67,13 +39,37 @@
         "La tendencia bajista está alineada con el sesgo de venta.",
         "RSI acompaña la idea bajista sin sobreventa extrema.",
         "El precio está por debajo de EMA 50/200 o reaccionando bajo ellas.",
-        "Posible ruptura bajista de rango, pero falta cierre de confirmación.",
-        "Hay tendencia clara, pero todavía no hay patrón confirmado."
+        "Hay tendencia clara, pero todavía no hay patrón confirmado.",
+        "El precio está cerca de EMA 50 o EMA 200 y podría reaccionar."
       ],
-      "precio": 77.41000366210938,
-      "precio_texto": "77.41",
+      "precio": 3714.39990234375,
+      "precio_texto": "3714.40",
       "score": 40,
       "semaforo": "VIGILAR",
+      "sesgo": "VENTA",
+      "symbol": "GC=F",
+      "temporalidad": "1H",
+      "tendencia": "Bajista",
+      "timestamp": "2026-12-18T00:00:00"
+    },
+    "Petróleo WTI": {
+      "activo": "Petróleo WTI",
+      "advertencias": [],
+      "alineacion": "Confirmada",
+      "contexto_1h": "BAJISTA",
+      "contexto_4h": "BAJISTA",
+      "entrada": "HABILITADA",
+      "motivos": [
+        "Patrón confirmado: ruptura de rango bajista.",
+        "La tendencia bajista está alineada con el sesgo de venta.",
+        "El precio está rompiendo un soporte con confirmación.",
+        "Relación riesgo/beneficio estimada aceptable (2.0:1).",
+        "El precio está por debajo de EMA 50/200 o reaccionando bajo ellas."
+      ],
+      "precio": 75.83000183105469,
+      "precio_texto": "75.83",
+      "score": 90,
+      "semaforo": "OPERATIVO",
       "sesgo": "VENTA",
       "symbol": "CL=F",
       "temporalidad": "1H",
@@ -81,5 +77,5 @@
       "timestamp": "2026-12-18T00:00:00"
     }
   },
-  "checked_at": "2026-12-14T23:17:50.817652+00:00"
+  "checked_at": "2026-12-15T16:51:58.506188+00:00"
 }
