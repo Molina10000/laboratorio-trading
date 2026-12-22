@@ -17,8 +17,8 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 1.0706638097763062,
-      "precio_texto": "1.07066",
+      "precio": 1.0705492496490479,
+      "precio_texto": "1.07055",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
@@ -44,8 +44,8 @@
         "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
         "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
       ],
-      "precio": 3604.60009765625,
-      "precio_texto": "3604.60",
+      "precio": 3620.10009765625,
+      "precio_texto": "3620.10",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "VENTA",
@@ -71,8 +71,8 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 84.29000091552734,
-      "precio_texto": "84.29",
+      "precio": 84.30999755859375,
+      "precio_texto": "84.31",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
@@ -82,5 +82,5 @@
       "timestamp": "2026-12-25T00:00:00"
     }
   },
-  "checked_at": "2026-12-22T18:21:17.017261+00:00"
+  "checked_at": "2026-12-22T23:21:33.395077+00:00"
 }
