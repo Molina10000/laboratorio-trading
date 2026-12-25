@@ -5,6 +5,7 @@
       "advertencias": [
         "El contexto multi-temporal no autoriza una compra ni una venta en este momento.",
         "No hay patrón confirmado en la última vela analizada.",
+        "RSI en zona neutral entre 40 y 60, sin impulso claro.",
         "Sin patrón confirmado, no se habilita una posible operación."
       ],
       "alineacion": "No confirmada",
@@ -16,15 +17,15 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 1.070778489112854,
-      "precio_texto": "1.07078",
-      "score": 45,
+      "precio": 1.0704345703125,
+      "precio_texto": "1.07043",
+      "score": 55,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
       "symbol": "EURUSD=X",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-12-25T00:00:00"
+      "timestamp": "2026-12-25T01:00:00"
     },
     "Oro": {
       "activo": "Oro",
@@ -80,5 +81,5 @@
       "timestamp": "2026-12-25T00:00:00"
     }
   },
-  "checked_at": "2026-12-24T21:39:50.105240+00:00"
+  "checked_at": "2026-12-25T01:55:57.670640+00:00"
 }
