@@ -25,7 +25,7 @@
       "symbol": "EURUSD=X",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-12-25T22:00:00"
+      "timestamp": "2027-01-01T00:00:00"
     },
     "Oro": {
       "activo": "Oro",
@@ -44,15 +44,15 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 3644.800048828125,
-      "precio_texto": "3644.80",
+      "precio": 3638.89990234375,
+      "precio_texto": "3638.90",
       "score": 0,
       "semaforo": "ESPERAR",
       "sesgo": "ESPERAR",
       "symbol": "GC=F",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-12-25T00:00:00"
+      "timestamp": "2027-01-01T00:00:00"
     },
     "Petróleo WTI": {
       "activo": "Petróleo WTI",
@@ -70,16 +70,16 @@
         "El sesgo permitido permanece en esperar; no se habilita ninguna entrada.",
         "1H todavia no confirma un patron operativo valido."
       ],
-      "precio": 80.52999877929688,
-      "precio_texto": "80.53",
+      "precio": 80.37999725341797,
+      "precio_texto": "80.38",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "ESPERAR",
       "symbol": "CL=F",
       "temporalidad": "1H",
       "tendencia": "Lateral",
-      "timestamp": "2026-12-25T00:00:00"
+      "timestamp": "2027-01-01T00:00:00"
     }
   },
-  "checked_at": "2026-12-27T20:10:39.882357+00:00"
+  "checked_at": "2026-12-28T00:00:23.994791+00:00"
 }
