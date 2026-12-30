@@ -28,33 +28,10 @@
     },
     "Oro": {
       "activo": "Oro",
-      "advertencias": [],
-      "alineacion": "Confirmada",
-      "contexto_1h": "BAJISTA",
-      "contexto_4h": "BAJISTA",
-      "entrada": "HABILITADA",
-      "motivos": [
-        "Patrón confirmado: ruptura de rango bajista.",
-        "La tendencia bajista está alineada con el sesgo de venta.",
-        "Relación riesgo/beneficio estimada aceptable (2.0:1).",
-        "El precio está por debajo de EMA 50/200 o reaccionando bajo ellas."
-      ],
-      "precio": 3529.5,
-      "precio_texto": "3529.50",
-      "score": 75,
-      "semaforo": "OPERATIVO",
-      "sesgo": "VENTA",
-      "symbol": "GC=F",
-      "temporalidad": "1H",
-      "tendencia": "Bajista",
-      "timestamp": "2027-01-01T00:00:00"
-    },
-    "Petróleo WTI": {
-      "activo": "Petróleo WTI",
       "advertencias": [
         "La senal local y el sesgo multi-temporal no coinciden; evitar operar contra el contexto permitido.",
         "No hay patrón confirmado en la última vela analizada.",
-        "La tendencia actual va en contra del sesgo operativo.",
+        "RSI en zona neutral entre 40 y 60, sin impulso claro.",
         "Sin patrón confirmado, no se habilita una posible operación."
       ],
       "alineacion": "Confirmada",
@@ -66,8 +43,35 @@
         "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
         "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
       ],
-      "precio": 76.88999938964844,
-      "precio_texto": "76.89",
+      "precio": 3537.0,
+      "precio_texto": "3537.00",
+      "score": 45,
+      "semaforo": "VIGILAR",
+      "sesgo": "VENTA",
+      "symbol": "GC=F",
+      "temporalidad": "1H",
+      "tendencia": "Bajista",
+      "timestamp": "2027-01-01T00:00:00"
+    },
+    "Petróleo WTI": {
+      "activo": "Petróleo WTI",
+      "advertencias": [
+        "La senal local y el sesgo multi-temporal no coinciden; evitar operar contra el contexto permitido.",
+        "No hay patrón confirmado en la última vela analizada.",
+        "RSI en zona neutral entre 40 y 60, sin impulso claro.",
+        "Sin patrón confirmado, no se habilita una posible operación."
+      ],
+      "alineacion": "Confirmada",
+      "contexto_1h": "BAJISTA",
+      "contexto_4h": "BAJISTA",
+      "entrada": "NO HABILITADA",
+      "motivos": [
+        "4H bajista + 1H bajista = alineacion confirmada.",
+        "El sesgo permitido es venta, pero la lectura actual de 1H no coincide con ese sesgo.",
+        "Hasta que la senal de entrada vuelva a alinearse con la multi-temporalidad, la entrada permanece en espera."
+      ],
+      "precio": 77.43000030517578,
+      "precio_texto": "77.43",
       "score": 45,
       "semaforo": "VIGILAR",
       "sesgo": "VENTA",
@@ -77,5 +81,5 @@
       "timestamp": "2027-01-01T00:00:00"
     }
   },
-  "checked_at": "2026-12-30T17:36:13.897508+00:00"
+  "checked_at": "2026-12-30T22:56:20.215086+00:00"
 }
